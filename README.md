@@ -1,1 +1,1 @@
-
+This project is unmaintained. Feel free to take what you want from it, mostly AI generated anyway, was mostly to see what the things can do, alongside at the time of programming this I was quite rusty at programming, any bugs therefore would be due to me missing bugs from the code generated.
